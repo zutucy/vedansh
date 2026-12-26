@@ -1,0 +1,6 @@
+{
+  "name": "Vedansh",
+  "description": "Create. Narrate. Bring Stories to Life. Multilingual AI audio, video, and storytelling studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
